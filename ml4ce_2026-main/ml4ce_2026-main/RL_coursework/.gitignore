@@ -1,0 +1,11 @@
+# Student outputs and local environment
+outputs/
+.venv/
+
+# Python and notebook state
+**/__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Windows download markers (Alternate Data Stream copies)
+*:Zone.Identifier
